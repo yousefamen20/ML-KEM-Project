@@ -50,4 +50,8 @@ py -m unittest -v tests.py
 - All three test cases should pass.
 
 ## Implementation Note
+<<<<<<< HEAD
 This project uses the `pykyber` library to perform ML-KEM-768 operations. It is a library-based implementation, not a from-scratch implementation of the mathematical algorithm.
+=======
+This project uses the `pykyber` library to perform ML-KEM-768 operations. It is a library-based implementation, not a from-scratch implementation of the mathematical algorithm.
+>>>>>>> 5f76dcaf4ae11346a97628fe98c20a2858b8b908
