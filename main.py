@@ -1,4 +1,3 @@
-
 from kem import generate_keypair, encapsulate, decapsulate
 
 
@@ -31,6 +30,8 @@ print("Alice Shared Secret Size:", len(alice_secret), "bytes")
 
 # STEP 4: VERIFY SHARED SECRETS
 print("\n[4] VERIFICATION")
+print("Bob Secret:  ", bob_secret.hex())
+print("Alice Secret:", alice_secret.hex())
 
 if bob_secret == alice_secret:
     print("Shared Secrets Match: TRUE")
